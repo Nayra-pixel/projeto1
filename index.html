@@ -1,0 +1,177 @@
+<!-- IDENTIFICA A VERSÃO DO NAVEGADOR -->
+<!DOCTYPE html>
+<!-- INICIA O HTML E DEFINE A LINGUAGEM -->
+<html lang="en">
+<!-- INICIO DO CABEÇALHO -->
+<head>
+    <!-- IDENTIFICA CARACTERES ESPECIAIS -->
+    <meta charset="UTF-8">
+    <!-- IDENTIFICA A LARGURA DO DISPOSITIVO E SEU ZOOM -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TÍTULO DA PÁGINA -->
+    <title>Projeto1</title>
+    <!-- FINAL DO CABEÇALHO -->
+</head>
+<!-- CORPO DA PÁGINA (CONTEÚDO) -->
+<body>
+
+    <!-- TÍTULOS -->
+    <h1>Escola de Programadores</h1>
+    <h2>Seja Bem-Vindo a nossa Escola</h2>
+    <h3>Desenvolvedor Nível 1</h3>
+    <h4>Desenvolvedor Nível 2</h4>
+    <h5>Desenvolvedor Nível 3</h5>
+    <h6>Desenvolvedor Nível 4</h6>
+
+    <!-- LINHA DIVISÓRIA -->
+
+    <hr>
+
+
+    <!-- PARÁGRAFOS -->
+
+    <p>Conteúdo da Aula 1</p>
+    <p>Conteúdo da Aula 2</p>
+    <p>Conteúdo da Aula 3</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione exercitationem quaerat ipsam consequatur quam amet aliquam natus laborum, atque, non enim sed cumque? Voluptates laudantium omnis quasi blanditiis, earum culpa.</p>
+
+    <!-- TRATAMENTO DE IMAGENS -->
+
+    <img src="./IagemCodigo.jpg" alt="Código html" width="500">
+
+    <!-- LISTAS ORDENDADAS -->
+     <ol>
+        <li>Conteúdo do vídeo 1</li>
+        <li>Conteúdo do vídeo 2</li>
+        <li>Conteúdo do vídeo 3</li>
+     </ol>
+
+     <ol type="I">
+        <li>Conteúdo do vídeo 1</li>
+        <li>Conteúdo do vídeo 2</li>
+        <li>Conteúdo do vídeo 3</li>
+     </ol>
+
+     <ol type="A">
+        <li>Conteúdo do vídeo 1</li>
+        <li>Conteúdo do vídeo 2</li>
+        <li>Conteúdo do vídeo 3</li>
+     </ol>
+
+     <!-- LISTA ÃO ORDENADA -->
+      <ul type="circle">
+        <li>Hardware</li>
+        <li>Software</li>
+        <li>Network</li>
+        <li>Peopleware</li>
+     </ul>
+
+      <ul type="square">
+        <li>Hardware</li>
+        <li>Software</li>
+        <li>Network</li>
+        <li>Peopleware</li>
+     </ul>
+    
+
+     <!-- TRATAMENTO DE INPUTS -->
+
+     <form>
+     <fieldset>
+        <legend>Tipos de Inputs</legend>
+        <p>Input de Texto: <input type="text"></p>
+        <p>Input de Senha: <input type="password"></p>
+        <p>Input de checkbox: <input type="checkbox"></p>
+        <p>Input de Radio: <input type="radio"></p>
+        <p>Input de E-mail: <input type="email"></p>
+        <p>Input de Pesquisar: <input type="search"></p>
+        <p>Input de URL: <input type="url"></p>
+        <p>Input de Imagem: <input type="image"></p>
+        <p>Input de Hora: <input type="time"></p>
+        <p>Input de Data: <input type="date"></p>
+        <p>Input de Range: <input type="range"></p>
+        <p>Input de Submit: <input type="submit"></p>
+        <p>Input de Cor: <input type="color"></p>
+        <p>Input de Arquivo: <input type="file"></p>
+        <p>Input de Hidden: <input type="hidden"></p>
+        <p>Input de Número: <input type="number"></p>
+        <p>Input de Número Personalizado: <input type="number" min="1" max="5"></p>
+        <p>Input de Reset: <input type="reset"></p>
+
+        <h2>Selecione uma opção</h2>
+        <select>
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JAVASCRIPT</option>
+        </select>
+
+        <h2>Selecione um grupo de opções</h2>
+        <select>
+            <optgroup label="Linguagem">
+                <option>JAVASCRIPT</option>
+                <option>Java</option>
+            </optgroup>
+            <optgroup label="Frameworks">
+                <option>Springboot</option>
+                <option>React</option>
+            </optgroup>
+        </select>
+      </fieldset>
+    </form>
+
+    <!-- Tabelas -->
+
+    <h3>Tabela Cursos Rápidos</h3>
+    <!-- Tabelas -->
+     <h3>Tabela de Cursos Rápidos</h3>
+     <table border="1">
+        <!-- Cabeçalho da tabela -->
+        <thead>
+            <!-- linha da tabela -->
+            <tr>
+                <th>Nome</th>
+                <th>Descrição</th>
+                <th>Foto</th>
+            </tr>
+        </thead>
+        <!-- corpo da tabela(conteúdo) -->
+        <tbody>
+            <tr>
+                <td>Python</td>
+                <td>Uma Linguagem Moderna</td>
+                <td><img src="img/foto1.jpg" alt="foto" width="100"></td>
+            </tr>
+            <tr>
+                <td>Java</td>
+                <td>Uma Linguagem de Alto Nível</td>
+                <td><img src="img/foto1.jpg" alt="foto" width="100"></td>
+            </tr>
+            <tr>
+                <td>Go Lang</td>
+                <td>Uma Linguagem Dinâmica</td>
+                <td><img src="img/foto1.jpg" alt="foto" width="100"></td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td>Promoção válida por até 30 dias.</td>
+            </tr>
+        </tfoot>
+
+     </table>
+
+<!-- Formularios -->
+
+     <h2>Dados Alunos</h2>
+    <form action="dados.html">
+        <input type="text" placeholder="Digite seu usuário" required>
+        <input type="password" placeholder="Digite sua senha" required>
+        <button type="submit">Entrar</button>
+    </form>
+
+
+<!-- FINAL DO CORPO DA PÁGINA -->
+</body>
+<!-- FINAL DO HTML -->
+</html>
